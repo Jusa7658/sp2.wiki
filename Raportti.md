@@ -12,4 +12,6 @@ Tehtävää 5 varten liitin herokussa käynnissä olevan sovelluksen omaan githu
 <img width="1726" alt="ss1" src="https://github.com/user-attachments/assets/dd8addec-cb0f-457f-801c-d5f677424854" />
 <img width="1726" alt="ss2" src="https://github.com/user-attachments/assets/d5830d4f-aaca-40ac-b6b2-e4ad34191bf8" />
 
+Deploymentin toiminta on testattu samaan tapaan kuin pilviapplikaation eli siten, että vaihdoin githubissa mqtt_mongo.js -tiedostoon tietokannan kokoelman nimeä ja tein uuden commitin. Tietokantaan alkoi tulla dataa uuteen kokoelmaan ilman että tein mitään herokussa. 
+
 
