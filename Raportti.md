@@ -1,8 +1,8 @@
 Tehtävää 4 varten kloonasin opettajan tarjoaman repositorion omalle koneelle. 
 
-Tämän jälkeen käytin gitin komentorivityökalua siirtääkseni repositorion omaan github-repositorioon. Tein deploymentin herokuun aluksi omalta koneelta. 
+Tämän jälkeen käytin gitin komentorivityökalua siirtääkseni repositorion omaan github-repositorioon. Tein deploymentin herokuun aluksi omalta koneelta ohjeiden mukaisesti. 
 
-Kun koodi pyöri herokussa, totesin sen toiminnan siten, että pilvessä ajettava koodi laittaa datan mongodb:hen eri nimiseen kokoelmaan kuin lokaalisti ajettu node red-sovellus. Datapaketteja on kertynyt kirjoitushetkellä 35 kpl.
+Kun koodi pyöri herokussa, varmistin sen toiminnan siten, että pilvessä ajettava koodi laittaa datan mongodb:hen eri nimiseen kokoelmaan kuin lokaalisti ajettu node red -sovellus. Datapaketteja on kertynyt kirjoitushetkellä 35 kpl.
 
 <img width="1726" alt="ss3" src="https://github.com/user-attachments/assets/fda62f2e-8eb9-4dbf-ac4b-bd05a4631ea2" />
 
