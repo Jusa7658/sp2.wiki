@@ -7,7 +7,7 @@ Kun koodi pyöri herokussa, varmistin sen toiminnan siten, että pilvessä ajett
 <img width="1726" alt="ss3" src="https://github.com/user-attachments/assets/fda62f2e-8eb9-4dbf-ac4b-bd05a4631ea2" />
 
 
-Tehtävää 5 varten liitin herokussa käynnissä olevan sovelluksen omaan github-repositoriooni. Nyt heroku on paritettu github-repositorioon siten, että kun repositorioon ajetaan uusi versio, sille tehdään automaattisesti uusi deployment.
+Tehtävää 5 varten liitin herokun asetuksista käynnissä olevan sovelluksen omaan github-repositoriooni. Nyt heroku on paritettu github-repositorioon siten, että kun repositorioon ajetaan uusi versio, sille tehdään automaattisesti uusi deployment.
 
 <img width="1726" alt="ss1" src="https://github.com/user-attachments/assets/dd8addec-cb0f-457f-801c-d5f677424854" />
 <img width="1726" alt="ss2" src="https://github.com/user-attachments/assets/d5830d4f-aaca-40ac-b6b2-e4ad34191bf8" />
